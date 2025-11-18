@@ -7,7 +7,8 @@ var fixture = new Fixture();
 var stringValue = fixture.Create<string>();
 
 // using Freeze means the fixture will create a singleton value of this type
-// and always return that value, irrespective of whether calling code uses Create // or Freeze
+// and always return that value, irrespective of whether calling code uses Create 
+// or Freeze
 var stringValue2 = fixture.Freeze<string>();
 
 var intValue = fixture.Create<int>();
