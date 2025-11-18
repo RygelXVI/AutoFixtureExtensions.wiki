@@ -6,7 +6,9 @@ Is using AutoFixture like a DI container worthwhile?  Can't I just use the Asp.N
 ```
 It depends... 
 
-Should you use the Asp.Net Core test server?  Yes!  Should you write unit tests for Asp.Net Core controllers (or minimal endpoints)?  Yes!
+Should you use the Asp.Net Core test server?  Yes!  
+
+Should you write unit tests for Asp.Net Core controllers (or minimal endpoints)?  Yes!
 
 The Asp.Net Core Test Server gets you much closer to the application configuration that you will use in production.  Using this is definitely something that you should try to do.  We are however, entering the world of integration tests, with all the added complexity that brings together with slower test execution and increased resources required.
 
