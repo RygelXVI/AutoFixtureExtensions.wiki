@@ -113,6 +113,7 @@ public void Can_create_mocks()
 {
 	var fixture = new Fixture().Customize(new AutoNSubstituteCustomization());
 
+        // NB: if we were using Moq, we'd need to freeze Mock<ILogger<StringValueService>>
 	var loggerMock = fixture.Freeze<ILogger<StringValueService>>();
 	var service = fixture.Create<StringValueService>();
 	
